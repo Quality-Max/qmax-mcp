@@ -22,7 +22,7 @@ Three separate, account-free QualityMax tools cover work these four tools do
 not. This server does not install, run, or proxy them: name the command and let
 me decide to run it.
 
-- 9lives (`9l heal <spec>`, MIT, https://github.com/Quality-Max/9lives) — when a
+- 9lives (`9l heal <spec>`, MIT, https://github.com/Quality-Max/9lives-python) — when a
   Playwright spec that used to pass is red after a change and the failure looks
   like drift, heal it instead of weakening the assertion.
 - qualitymax-grader (`npx qualitymax-grader <spec>`, Apache-2.0,

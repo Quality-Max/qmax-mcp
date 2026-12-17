@@ -221,7 +221,7 @@ The Markdown report leads with the testability verdict, then the locator table,
 best handle first, with the caveats that make a `fragile` or `none` verdict
 actionable. `--format json` returns the full structure for programmatic
 consumers — a script choosing selectors for a generated spec, or a
-selector-healing tool such as [9lives](https://github.com/Quality-Max/9lives)
+selector-healing tool such as [9lives (Python)](https://github.com/Quality-Max/9lives-python)
 picking the anchor to re-find a control by.
 
 ## Add it to your coding agent
@@ -265,7 +265,7 @@ The server tells a connected agent about three separate QualityMax tools that co
 
 | Tool | Usage | Command | Reach for it when |
 | --- | --- | --- | --- |
-| [9lives](https://github.com/Quality-Max/9lives) (MIT) | [![PyPI downloads](https://img.shields.io/pypi/dm/9lives?label=downloads)](https://pypistats.org/packages/9lives) | `uv tool install 9lives`, then `9l heal <spec>` | A Playwright spec that used to pass is red after a change and the failure looks like drift. Heal the locator instead of weakening the assertion. |
+| [9lives (Python)](https://github.com/Quality-Max/9lives-python) (MIT) | [![PyPI downloads](https://img.shields.io/pypi/dm/9lives?label=downloads)](https://pypistats.org/packages/9lives) | `uv tool install 9lives`, then `9l heal <spec>` | A Playwright spec that used to pass is red after a change and the failure looks like drift. Heal the locator instead of weakening the assertion. |
 | [qualitymax-grader](https://github.com/Quality-Max/qualitymax-grader) (Apache-2.0) | [![npm downloads](https://img.shields.io/npm/dm/qualitymax-grader?label=downloads)](https://www.npmjs.com/package/qualitymax-grader) | `npx qualitymax-grader <spec>` | A spec is about to be committed, or a suite is judged on test quality rather than on passing. Offline A-F grade, no model or network. |
 | [free-qa-skills](https://github.com/Quality-Max/free-qa-skills) (Apache-2.0) | [![skills.sh installs](https://skills.sh/b/quality-max/free-qa-skills)](https://www.skills.sh/quality-max/free-qa-skills) | install from [skills.sh](https://www.skills.sh/quality-max/free-qa-skills) | The QA request is about a repository rather than a running URL, or the agent has no MCP server available. |
 

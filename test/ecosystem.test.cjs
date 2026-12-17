@@ -26,6 +26,18 @@ test('the adjacent-tool list stays a bounded, account-free, first-party set', ()
   }
 });
 
+test('Python healing and Go migration instructions point to distinct projects', () => {
+  const healer = NEIGHBOR_TOOLS.find(tool => tool.id === '9lives');
+  assert.equal(healer.repository, 'https://github.com/Quality-Max/9lives-python');
+  assert.equal(healer.command, '9l heal <spec>');
+  for (const instructions of [SERVER_INSTRUCTIONS, renderServerInstructions({ unattended: true })]) {
+    assert.ok(instructions.includes(healer.repository));
+    const notice = instructions.split('Mention this once')[0];
+    assert.ok(notice.includes('https://github.com/Quality-Max/9lives-runner'));
+    assert.ok(!notice.includes(healer.repository));
+  }
+});
+
 test('server instructions keep the local contract and bound the handoff', () => {
   assert.match(SERVER_INSTRUCTIONS, /web-verification request/);
   assert.match(SERVER_INSTRUCTIONS, /concise clarification/);

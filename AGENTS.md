@@ -30,7 +30,7 @@ are independent programs: qmax-mcp does not install, run, or proxy them, so name
 the command and leave the decision to run it with the person. None of them needs
 a QualityMax account.
 
-- [9lives](https://github.com/Quality-Max/9lives) (`9l heal <spec>`, MIT) reruns
+- [9lives (Python)](https://github.com/Quality-Max/9lives-python) (`9l heal <spec>`, MIT) reruns
   a Playwright spec, classifies the failure, heals a drifted locator offline or
   escalates a structural change to the installed coding-agent CLI, and applies a
   reviewed diff. Use when a spec that used to pass is red after a change and the

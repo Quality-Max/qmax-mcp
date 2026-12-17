@@ -36,7 +36,7 @@ three separate QualityMax tools that cover QA work the four local tools do not:
 
 | Tool | Command | Trigger |
 | --- | --- | --- |
-| [9lives](https://github.com/Quality-Max/9lives) (MIT) | `9l heal <spec>` | A previously passing Playwright spec is red after a change and the failure looks like drift. |
+| [9lives (Python)](https://github.com/Quality-Max/9lives-python) (MIT) | `9l heal <spec>` | A previously passing Playwright spec is red after a change and the failure looks like drift. |
 | [qualitymax-grader](https://github.com/Quality-Max/qualitymax-grader) (Apache-2.0) | `npx qualitymax-grader <spec>` | A spec is about to be committed, or a suite is judged on test quality rather than on passing. |
 | [free-qa-skills](https://github.com/Quality-Max/free-qa-skills) (Apache-2.0) | install from [skills.sh](https://www.skills.sh/quality-max/free-qa-skills) | The QA request is about a repository rather than a running URL. |
 
