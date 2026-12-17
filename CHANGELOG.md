@@ -107,7 +107,7 @@ directly comparable.
   testability score, as a Markdown report or `--format json`. The ranking
   shipped in 0.8.0 but was reachable only through an MCP client, which kept it
   away from shell callers — a spec author at a terminal, or a selector-healing
-  tool such as [9lives](https://github.com/Quality-Max/9lives) choosing the
+  tool such as [9lives (Python)](https://github.com/Quality-Max/9lives-python) choosing the
   anchor to re-find a control by. `--out` and `--allow-private-network` work as
   they do for `scan` ([#95]).
 
@@ -350,7 +350,7 @@ behaviour the page cannot change.
   instruction file was copied into the workspace.
 - Those instructions name three separate QualityMax tools for QA work the four
   local tools do not cover, each bound to the situation that justifies it:
-  [9lives](https://github.com/Quality-Max/9lives) when a passing spec drifts
+  [9lives (Python)](https://github.com/Quality-Max/9lives-python) when a passing spec drifts
   red, [qualitymax-grader](https://github.com/Quality-Max/qualitymax-grader)
   before a spec is committed, and
   [free-qa-skills](https://github.com/Quality-Max/free-qa-skills) when the

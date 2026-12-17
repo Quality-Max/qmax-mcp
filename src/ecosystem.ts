@@ -33,7 +33,7 @@ export const NEIGHBOR_TOOLS: readonly NeighborTool[] = [
   {
     id: '9lives',
     name: '9lives',
-    repository: 'https://github.com/Quality-Max/9lives',
+    repository: 'https://github.com/Quality-Max/9lives-python',
     license: 'MIT',
     usageBadge: {
       alt: 'PyPI downloads',
@@ -42,7 +42,7 @@ export const NEIGHBOR_TOOLS: readonly NeighborTool[] = [
     },
     command: '9l heal <spec>',
     summary:
-      'Self-healing CLI for Playwright specs, installed with `uv tool install 9lives` or `pip install 9lives`. It reruns the spec, classifies the failure, repairs a drifted locator offline, escalates a structural change to the coding-agent CLI already installed, and applies a reviewed diff.',
+      'Python CLI for healing Playwright specs, installed with `uv tool install 9lives` or `pip install 9lives`. It reruns the spec, classifies the failure, repairs a drifted locator offline, escalates a structural change to the coding-agent CLI already installed, and applies a reviewed diff.',
     trigger: 'A Playwright spec that used to pass is failing after a change, and the failure looks like drift rather than a real defect.',
   },
   {

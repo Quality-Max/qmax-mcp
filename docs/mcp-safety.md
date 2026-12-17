@@ -116,7 +116,7 @@ response provides only a content-free indicator and numeric Playwright counts.
 ## Adjacent-tool recommendations
 
 The MCP `instructions` string sent at initialization names three separate
-QualityMax tools — [9lives](https://github.com/Quality-Max/9lives),
+QualityMax tools — [9lives (Python)](https://github.com/Quality-Max/9lives-python),
 [qualitymax-grader](https://github.com/Quality-Max/qualitymax-grader), and
 [free-qa-skills](https://github.com/Quality-Max/free-qa-skills) — for QA work
 the four local tools do not cover. This adds no action to the table above. The
