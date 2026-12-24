@@ -1,5 +1,7 @@
 # QualityMax QA MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quality-max-qmax-mcp-2b4a5927/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quality-max-qmax-mcp-2b4a5927)
+
 [![npm version](https://img.shields.io/npm/v/@qualitymax/qmax-mcp?color=217a45)](https://www.npmjs.com/package/@qualitymax/qmax-mcp)
 [![npm downloads](https://img.shields.io/npm/dm/@qualitymax/qmax-mcp)](https://www.npmjs.com/package/@qualitymax/qmax-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
