@@ -23,7 +23,7 @@ The four local tools require no QualityMax account, API key, or hosted service.
 
 [Documentation](https://docs.qualitymax.io/) · [Hosted MCP setup](https://docs.qualitymax.io/quickstart-mcp/) · [Local demo](demo/README.md)
 
-This package provides four standalone local tools. To review a browser run saved in a team project, connect separately to [QualityMax Cloud](https://docs.qualitymax.io/qualitymax-cloud/) using the hosted MCP setup. Give your agent the project and run ID and ask which assertions ran.
+This package provides four standalone local tools. To review a browser run saved in a team project, connect separately to [QualityMax Cloud](https://docs.qualitymax.io/qualitymax-cloud/) using the hosted MCP setup. Give your agent the project and run ID and ask which assertions ran. The [saved run walkthrough](https://docs.qualitymax.io/execution/#inspect-a-saved-run-with-mcp) covers optional evidence, opaque receipt references and how to keep the investigation read-only.
 
 ## Start with a useful result
 
